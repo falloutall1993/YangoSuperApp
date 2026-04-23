@@ -1,0 +1,28 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "versements",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "chauffeurId", "order": "ASCENDING" },
+        { "fieldPath": "date", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "versements",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "date", "order": "ASCENDING" },
+        { "fieldPath": "chauffeurNom", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "frais",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "date", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
